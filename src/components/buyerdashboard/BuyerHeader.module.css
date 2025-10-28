@@ -1,0 +1,20 @@
+.adminHeaderContainer{
+    width: 100vw;
+    height: 180px;
+    background-color:rgba(0, 0, 0);
+    color: #74C365;
+    border: 2px solid transparent;
+    text-align: center;
+}
+.headercontent{
+    margin: 0;
+    padding: 0;
+    font-size: 2.5rem;
+}
+.headercontent p{
+    margin-bottom: 2px;
+}
+.headerRuler{
+    width: 600px;
+    border: 1px solid #74C365;
+}

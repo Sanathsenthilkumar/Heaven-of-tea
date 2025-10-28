@@ -1,0 +1,11 @@
+.surveyBody{
+    width: 100vw;
+    height: 1100px;
+    position: absolute;
+    background-image: url(/tea4.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+}

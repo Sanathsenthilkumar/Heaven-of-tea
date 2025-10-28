@@ -1,0 +1,92 @@
+/* Footer container styling */
+.footer {
+    width: 100%;
+    background-color: #74C365;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+    border-top: 2px solid black;
+    position: absolute;
+    top: 300%;
+}
+
+/* Aligning the elements inside footer */
+.loginField,
+.mediaContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.loginField {
+    font-size: 18px;
+    text-align: center;
+    margin-left: 40px;
+}
+
+.loginField p {
+    margin: 5px 0;
+}
+
+.loginField button {
+    width: 150px;
+    border-radius: 25px;
+    border: 2px solid black;
+    height: 40px;
+    background-color: black;
+    color: #74C365;
+    box-shadow: 0 0 7px black;
+    transition: all 0.3s ease-in-out;
+    margin: 5px 0;
+    cursor: pointer;
+}
+
+.loginField button:hover {
+    background-color: #74C365;
+    color: black;
+    box-shadow: 0 0 10px #74C365;
+    text-decoration: underline;
+}
+
+.homeCopyrights {
+    font-size: 16px;
+    color: black;
+    text-align: center;
+    width: 100%;
+    margin-left: 20px;
+}
+
+.mediaContainer {
+    gap: 15px;
+    margin-right: 40px; 
+}
+
+.mediaContainer p {
+    font-size: 16px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.mediaContainer p:hover {
+    color: #74C365;
+}
+
+@media (max-width: 768px) {
+    .footer {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .loginField, .mediaContainer {
+        margin-bottom: 20px;
+        padding-left: 10px;
+        padding-right: 10px; 
+    }
+
+    .loginField button {
+        width: 200px;
+    }
+}

@@ -1,0 +1,20 @@
+.adminBodyContainer{
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  background-color: #74C365;
+  width: 100vw;
+}
+.userDataContainer{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 75px;
+  position: relative;
+  top: 30px;
+}
+.displayOne, .displayTwo{
+  background-color: black;
+  box-shadow: 0 0 10px black
+}

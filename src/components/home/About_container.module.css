@@ -1,0 +1,32 @@
+.secondView{
+    background-color: black;
+    display: flex;
+    position: relative;
+}
+.secondText{
+    position: absolute;
+    left: 50%;
+    top: 5%;
+    transform: translate(-50%);
+    color: #74C365;
+    width: 800px;
+    text-align: center;
+}
+.aboutContainer{
+    position: absolute;
+    top: 30%;
+    left:10%;
+    transform: translateX(-25%);
+    color: #74C365;
+    width: 600px;
+    height: auto;
+    padding: 40px;
+    border-top: 5px solid yellow;
+    border-right: 5px double yellow;
+    border-top-right-radius: 55px;
+    margin-left: 45px;
+}
+.headerRuler{
+    width: 250px;
+    border: 1px solid #74C365;
+}

@@ -1,0 +1,21 @@
+.sellerDashboardHeader{
+    width: 100vw;
+    height: 180px;
+    text-align: center;
+    font-size: 1.2rem;
+    color: #74C365;
+    background-color: black;
+    border: 2px solid transparent;
+    padding: 0;
+    margin: 0;
+}
+.headerRuler{
+    width: 600px;
+    border: 1px solid #74C365;
+}
+.navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 31px;
+}

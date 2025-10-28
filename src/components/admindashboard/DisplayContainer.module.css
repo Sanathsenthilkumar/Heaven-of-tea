@@ -1,0 +1,17 @@
+.displayContainer{
+    color: #74C365;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.displayTable{
+    padding: 50px;
+    font-size: 1.25rem;
+}
+.displayTable td{
+    padding: 15px;
+}
+.displayTable .valueField{
+    align-items: center;
+    padding-left: 150px;
+}

@@ -1,0 +1,63 @@
+.signInContainer{
+    background-image: url(/tea5.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.vhContainer{
+    width: 100vw;
+    height: 100vh;
+}
+.signinFormContainer{
+    border: 3px solid #74C365;
+    width: 320px;
+    height: 420px;
+    background-color:rgba(0, 0, 0, 0.9);
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    box-sizing: border-box;
+    padding: 50px;
+    border-radius: 3px;
+}
+.signinFormContainer h1{
+    margin: 0;
+    padding: 0 0 20px;
+    text-align: center;
+    font-size: 22px;
+}
+.label{
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+    font-size: 18px;
+}
+.signinFormContainer input[type="email"], input[type="password"], input[type="submit"] {
+    border: none;
+    border-bottom: 1px solid #fff;
+    background: transparent;
+    outline: none;
+    height: 30px;
+    width: 90%;
+    margin-bottom: 10px;
+}
+.signinFormContainer input[type="submit"]{
+    background-color: #74C365;
+    border: 0;
+    height: 40px;
+    color:white;
+    font-size: 20px;
+    border-radius: 3px;
+    margin-top: 25px;
+}
+.signinFormContainer input[type="submit"]:hover{
+    background-color: white;
+    border: 2px solid #74C365;
+    background-color: black;
+    color: #74C365;
+    transition: background 0.2s;
+}
+.signinFormContainer input{
+    color: white;
+}

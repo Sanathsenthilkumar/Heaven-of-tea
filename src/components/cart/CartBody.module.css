@@ -1,0 +1,196 @@
+.cartContainer {
+  padding: 2rem;
+  max-width: 100vw;
+  margin: 0 auto;
+  background-color: #74C365;
+  height: 100vh;
+}
+.cartContainer h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #222;
+  text-align: center;
+}
+.cartItems {
+  width: 660px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin: 0 auto;
+}
+.cartItem img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+.itemDetails {
+  flex: 1;
+}
+.itemDetails h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: #74C365;
+}
+.itemDetails p {
+  font-size: 1rem;
+  margin: 0.25rem 0;
+  color: #74C365;
+}
+.quantityControls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.75rem 0;
+}
+.quantityControls button {
+  width: 30px;
+  height: 30px;
+  background-color: #ddd;
+  border: none;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.quantityControls button:hover {
+  background-color: #bbb;
+}
+.quantityControls span {
+  min-width: 25px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1rem;
+  color: #333;
+}
+.removeBTN {
+  padding: 0.5rem 1rem;
+  background-color: #74C365;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.removeBTN:hover {
+  background-color: black;
+  color: #74C365;
+  transition: background 0.2s;
+}
+.total {
+  font-size: 1.25rem;
+  font-weight: bold;
+  text-align: right;
+  margin-top: 1rem;
+  color: black;
+}
+.checkoutButton {
+  margin-top: 1.5rem;
+  padding: 0.75rem;
+  background-color: 74C365;
+  color: #74C365;
+  border : 2px solid #74C365; 
+  background-color: black;
+  font-size: 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  width: 100%;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  transition: background 0.3s;
+}
+.checkoutButton:hover {
+  color: black;
+  background-color: #74C365;
+  border: 2px solid black;
+  transition: background 0.3s;
+}
+.cartItem {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: black;
+  border-radius: 1rem;
+  border: 2px solid #74C365;
+  padding: 1rem;
+  box-shadow: 0 0 10px black;
+  gap: 2rem;
+  width: 100%;
+}
+.cartItem img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 0.75rem;
+  flex-shrink: 0;
+}
+.removeBTN:hover {
+  background-color: black;
+  color: #74C365;
+  border: 2px solid #74C365;
+  transition: background 0.2s;
+}
+.itemDetails {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.controlsRow {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem; /* increased spacing */
+  margin-top: 0.5rem;
+}
+.quantityControls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+}
+.quantityControls button {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 50%;
+  background-color: #74C365;
+  color: black;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  height: 36px;
+  width: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.quantityControls button:hover {
+  background-color: black;
+  color: #74C365;
+  border: 2px solid #74C365;
+  transition: background 0.2s;
+}
+.quantityControls span {
+  font-size: 1rem;
+  min-width: 1.5rem;
+  text-align: center;
+  color: #74C365;
+}
+.removeBTN {
+  align-self: flex-start;
+  padding: 0.5rem 1.2rem;
+  background-color: #74C365;
+  color: black;
+  border: none;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+  height: 36px; /* match quantity button height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 8px;
+}

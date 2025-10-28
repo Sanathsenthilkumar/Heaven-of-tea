@@ -1,0 +1,15 @@
+.footerContainer{
+    position: absolute;
+    background-color: #74C365;
+    color: black;
+    width: 100vw;
+    height: 100px;
+    top: 225vh;
+}
+.footerContainer p{
+    position: inherit;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-size: 18px;
+}

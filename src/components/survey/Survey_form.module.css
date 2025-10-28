@@ -1,0 +1,85 @@
+.formContainer{
+    color: #74C365;
+    position: absolute;
+    top: 50%;
+    left: 50%;;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    font-size: 18px;
+    background-color: rgba(0, 0, 0, 0.95);
+    padding: 50px;
+}
+.label{
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+    font-size: 18px;
+}
+.input[type="text"],.input[type="number"],.input[type="email"]{
+    border: none;
+    border-bottom: 1px solid #74C365;
+    background: transparent;
+    outline: none;
+    color: white;
+    height: 30px;
+    width: 75%;
+    margin-bottom: 10px;
+}
+.textarea{
+    border: none;
+    border-bottom: 1px solid #74C365;
+    border-left: 1px solid #74C365;
+    background: transparent;
+    width: 75%;
+    margin-top: 10px;
+    color: white;
+    outline: none;
+}
+.select{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: rgba(0, 0, 0, 0.95);
+    color: #74C365;
+    font-size: 16px;
+    cursor: pointer;
+    outline: none;
+    height: 30px;
+    width: 75%;
+}
+option{
+    background: transparent;
+    color:#74C365;
+}
+.input[type="submit"]{
+    background-color: #74C365;
+    border: 0;
+    height: 40px;
+    color: black;
+    font-size: 20px;
+    margin-top: 25px;
+    width: 300px;
+}
+.input[type="submit"]:hover{
+    background-color: black;
+    border: 2px solid #74C365;
+    color: #74C365;
+    transition: all 0.3s;
+}
+.radioGroup{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.input,.lable,.radioGroup{
+    margin-bottom: 10px;
+}
+.input{
+    margin-top: 10px;
+}
+.radioGroup input[type="radio"]{
+    width: 15px;
+    height: 15px;
+    border: 0;
+    accent-color: #9fef00;
+}

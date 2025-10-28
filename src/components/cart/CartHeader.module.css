@@ -1,0 +1,21 @@
+.mainContainer{
+    width: 100vw;
+    height: 200px;
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+.CartHeaderContainer h1{
+    color: #74C365;
+    font-size: 2.5rem;
+    margin-bottom: 0;
+}
+.cartHR{
+    width: 300px;
+    border: 1px solid #74C365;
+    margin-bottom: 15px;
+}

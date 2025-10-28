@@ -1,0 +1,66 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin:0;
+}
+.navigationBar{
+    width: 100%;
+    margin: 0;
+    padding:0 ;
+    box-shadow: 0 -6px 16px -8px #74C365;
+    background-color: rgba(0, 0, 0, 0.87);
+    color: #74C365;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 2rem;
+    padding: 0 3rem;
+    font-size: 1.2rem;   
+    margin-bottom: -1rem;
+    height: 50px;
+}
+.navigationBar ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    text-align: center;
+}
+.homePage{
+    font-size: 2rem;
+}
+.homePage:hover{
+    color: white;
+    text-decoration: underline;
+    text-decoration-color: #74C365;
+    transition: all 0.5s;
+}
+.navigationBar a{
+    text-decoration: none;
+    color: #74C365;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0.25rem;
+}
+.navigationBar .liActive:hover{
+    color: white;
+    text-decoration: underline;
+    text-decoration-color: #74C365;
+    transition: all 0.5s;
+}
+ul .endListItem{
+    /* border-left: transparent !important;*/
+    border-right: transparent !important; 
+}
+
+.navigationBar li{
+    /* border-right: 1px solid #9fef00;*/
+    border-left: 1px solid #74C365; 
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}

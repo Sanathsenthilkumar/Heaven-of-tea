@@ -1,0 +1,91 @@
+.thirdView {
+    background-color: black;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.mainNavContainer {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 65%;
+    height: 75%;
+    box-shadow: 0 0 10px white;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center; /* Center all items horizontally */
+    gap: 20px;
+}
+
+.navHeaderContainer {
+    border: 2px solid yellow;
+    color: #74C365;
+    width: 300px;
+    text-align: center;
+    margin: 0 auto; /* Center header container */
+}
+
+.imageContainer {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px; /* Add space between images */
+    width: 100%; /* Ensure the images stretch across */
+}
+
+.imgContent {
+    padding: 10px;
+    background-color: black;
+    box-shadow: 0 0 10px white;
+    border-radius: 5px;
+    width: 230px;
+    height: 350px;
+    background-size: cover;
+    background-position: center;
+}
+
+.buttonContainer {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px; /* Add space between buttons */
+    width: 100%;
+}
+
+.navBtn {
+    padding: 10px;
+    border: 2px solid yellow;
+    background-color: black;
+    color: #74C365;
+    width: 230px;
+    height: 50px;
+    font-size: 18px;
+    transition: all 0.3s ease-in-out;
+}
+
+.navBtn:hover {
+    text-decoration: underline;
+    text-decoration-color: #74C365;
+    border-color: transparent;
+    box-shadow: 0 0 10px yellow;
+}
+
+.firstImg {
+    background-image: url(/nav_tea1.webp);
+    background-size: cover;
+    background-position: center;
+}
+
+.secondImg {
+    background-image: url(/nav_tea2.webp);
+    background-size: cover;
+    background-position: center;
+}
+
+.thirdImg {
+    background-image: url(/nav_tea3.jpg);
+    background-size: cover;
+    background-position: center;
+}

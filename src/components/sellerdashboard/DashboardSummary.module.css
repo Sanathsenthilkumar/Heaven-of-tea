@@ -1,0 +1,25 @@
+.summaryContainer{
+    background-color: black;
+    color: #74C365;
+    padding: 20px;
+    width: 450px;
+    border: 2px solid #74C365;
+    text-align: center;
+    font-size: 1.5rem;
+    box-shadow: 0 0 10px black;
+}
+.summaryContainer h2{
+    margin-bottom: 1rem;
+}
+.summaryContent{
+    margin-top: 10px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+.summaryContent span{
+    font-weight: bold;
+}
+.headerRuler{
+    width: 250px;
+    border: 1px solid #74C365;
+}

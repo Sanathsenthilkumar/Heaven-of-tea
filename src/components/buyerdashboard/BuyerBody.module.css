@@ -1,0 +1,43 @@
+.buyerBodyContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100vw;
+    height: calc(100vh - 180px);
+    background-color:#74C365 ;
+    position: absolute;
+    top: 180px;
+}
+.productsContainer{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.productGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 100px;
+    justify-content: center;
+    align-items: start;
+    padding: 20px;
+}
+.productCard{
+    background: black;
+    color: #74C365;
+    padding: 1.2rem;
+    border-radius: 12px;
+    box-shadow:  0 0 10px black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s ease;
+    border: 2px solid #74C365;
+}
+.productCard:hover {
+    transform: translateY(-5px);
+  }
+.headerRuler{
+    width: 100%;
+    border: 1px solid #74C365;
+}
